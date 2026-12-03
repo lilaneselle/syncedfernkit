@@ -23,26 +23,19 @@ void max_of_two() {
     (void)m;
 }
 
-void count_vowels() {
-    std::string text = "prism bridge";
-    int vowels = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        char ch = text[i];
-        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
-    }
-    (void)vowels;
-}
-
 extern "C" int subtle_compass();
-extern "C" void bright_hollow();
-extern "C" void brisk_spruce();
+extern "C" void golden_orbit();
+extern "C" void noble_thicket();
+extern "C" void mellow_kite();
+extern "C" void calm_canyon();
 
 int main() {
     count_spaces();
     digit_count();
     max_of_two();
-    count_vowels();
-    bright_hollow();
-    brisk_spruce();
+    golden_orbit();
+    noble_thicket();
+    mellow_kite();
+    calm_canyon();
     return subtle_compass();
 }
